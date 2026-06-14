@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whatsapp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="title">
+        <b><h1 style="color:rgb(11, 28, 1);">Chatsapp</h1></b>
+         <br><br><br>
+    </div>
+    
+
+  <% for( let chat of chats){ %>
+    <div class="chat">
+       <p>From :<i> <%=  chat.from %></i></p>
+       
+       <p>to : <%=  chat.to %></p>
+       
+       <div class="msg">
+       <p>message: <%=  chat.msg %></p>
+       </div>
+       
+       <p>Date: <%=  chat.created_at%></p>
+         <hr>
+
+         <button class="btn">edit</button>
+         <button class="btn">delete</button>
+         <button class="btn">Send</button>
+    </div>
+
+ <% } %>
+
+</body>
+</html>
